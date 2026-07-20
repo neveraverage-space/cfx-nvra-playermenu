@@ -1,9 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.0.0",
   "download": "https://portal.cfx.re/",
   "changelog": [
-    "Performance verbessert",
-    "Fehler beim Start behoben",
-    "Neue Konfigurationsoption hinzugefügt"
+    "fixed some bugs when opened"
   ]
 }
